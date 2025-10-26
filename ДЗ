@@ -1,0 +1,18 @@
+a = int(input()) 
+a1 = a % 1000 // 100 
+a2 = a % 100 // 10 
+a3 = a % 10 
+summ = a1 + a2 + a3 
+if summ % 2 == 0: 
+    print("True") 
+else: 
+    print("False")
+
+
+a1 = int(input()) 
+a2 = int(input()) 
+a3 = int(input()) 
+if a1 == a2 and a1 == a3 and a2 == a3: 
+    print('True') 
+else: 
+    print('False')
